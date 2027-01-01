@@ -1,0 +1,34 @@
+[
+  {
+    "id": "rock",
+    "name": "🎸 熱音社",
+    "tagline": "人氣爆棚但器材費像無底洞的搖滾魂",
+    "passiveText": "被動：所有【知名度】正面增加額外 +3",
+    "passiveType": "fame_boost",
+    "stats": { "budget": 40, "morale": 55, "trust": 45, "fame": 65 }
+  },
+  {
+    "id": "cs",
+    "name": "💻 電研社",
+    "tagline": "靠幫學校寫系統賺外快，但社員都在社辦打電動",
+    "passiveText": "被動：所有【社費】扣除傷害減免 3 點",
+    "passiveType": "budget_shield",
+    "stats": { "budget": 60, "morale": 40, "trust": 55, "fame": 45 }
+  },
+  {
+    "id": "acg",
+    "name": "🎨 漫研社",
+    "tagline": "同人周邊賣到翻，但常被教官關心社辦海報",
+    "passiveText": "被動：所有【社費】正面收入額外 +4",
+    "passiveType": "budget_boost",
+    "stats": { "budget": 55, "morale": 60, "trust": 35, "fame": 50 }
+  },
+  {
+    "id": "dance",
+    "name": "🕺 熱舞社",
+    "tagline": "向心力無敵，永遠在跟總務處搶鏡子跟廣場",
+    "passiveText": "被動：所有【凝聚力】正面增加額外 +3",
+    "passiveType": "morale_boost",
+    "stats": { "budget": 45, "morale": 65, "trust": 45, "fame": 55 }
+  }
+]
