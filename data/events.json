@@ -1,0 +1,192 @@
+[
+  {
+    "id": "evt_receipt_reject",
+    "title": "總務處的無情退件",
+    "speaker": "總務處阿姨",
+    "minWeek": 1,
+    "text": "「同學，你們這張便當收據沒有打學校統編，而且發票上寫『五十嵐』不能用社費報帳喔！」",
+    "choices": [
+      {
+        "label": "社長自掏腰包加社費硬補平",
+        "effect": { "budget": -15, "morale": 10, "trust": 5, "fame": 0 },
+        "feedback": "社員覺得你超罩，但社費直接縮水一大截。"
+      },
+      {
+        "label": "請大家把飲料錢吐出來均攤",
+        "effect": { "budget": 0, "morale": -15, "trust": 5, "fame": 0 },
+        "feedback": "大家嘴上說沒關係，下次社課卻默默少了四個人。"
+      }
+    ]
+  },
+  {
+    "id": "evt_club_expo_power",
+    "title": "社團博覽會搶延長線",
+    "speaker": "隔壁攤社長",
+    "minWeek": 1,
+    "text": "社博開張前十分鐘，你發現全場只剩最後一個插座，隔壁吉他社已經拿著延長線衝過來了！",
+    "choices": [
+      {
+        "label": "立刻買兩箱運動飲料跟對方談共用",
+        "effect": { "budget": -10, "morale": 5, "trust": 5, "fame": 12 },
+        "feedback": "兩社合體演出吸引整排高一新生，攤位報名表寫到爆。"
+      },
+      {
+        "label": "先插先贏，現場拼手速直接搶下來",
+        "effect": { "budget": 0, "morale": 8, "trust": -10, "fame": 5 },
+        "feedback": "順利通電了，但社聯會把你們記了一筆爭議紀錄。"
+      }
+    ]
+  },
+  {
+    "id": "evt_alumni_ac",
+    "title": "畢業學長回來蹭冷氣",
+    "speaker": "神秘的 15 屆學長",
+    "minWeek": 1,
+    "text": "已經上大學的學長提著兩袋雞排走進社辦，吹著冷氣開始指導大家社團應該怎麼經營。",
+    "choices": [
+      {
+        "label": "熱情招待，順便開口拉一筆學長姐贊助",
+        "effect": { "budget": 15, "morale": 8, "trust": -5, "fame": 5 },
+        "feedback": "學長面子掛不住掏了兩千元贊助，不過警衛對沒換證的校外人士有點意見。"
+      },
+      {
+        "label": "禮貌請學長到校外咖啡廳聊，維持社課進度",
+        "effect": { "budget": -5, "morale": -5, "trust": 12, "fame": 0 },
+        "feedback": "指導老師稱讚你公私分明，但學弟妹有點惋惜沒吃到雞排。"
+      }
+    ]
+  },
+  {
+    "id": "evt_sponsor_drink",
+    "title": "校門口飲料店的拉贊助考驗",
+    "speaker": "手搖飲老闆",
+    "minWeek": 2,
+    "text": "老闆說願意贊助你們成發三千元，但條件是整個學期社團 IG 每週都要發一篇限動幫他們宣傳。",
+    "choices": [
+      {
+        "label": "為了社費拚了，全體幹部開始寫業配文案",
+        "effect": { "budget": 20, "morale": -8, "trust": 0, "fame": -5 },
+        "feedback": "社費進帳超補！雖然有同學留言吐槽你們變成飲料店粉專。"
+      },
+      {
+        "label": "改談「社團卡打九折」互惠合作，不收現金",
+        "effect": { "budget": 5, "morale": 10, "trust": 5, "fame": 8 },
+        "feedback": "現金拿得不多，但憑社員證買飲料折五元讓招新大受歡迎。"
+      }
+    ]
+  },
+  {
+    "id": "evt_room_inspection",
+    "title": "學務處突襲社辦整潔檢查",
+    "speaker": "社團活動組長",
+    "minWeek": 2,
+    "text": "組長突然推開社辦大門，看見沙發上堆著三週前的泡麵碗、吉他盒和成發海報草稿。",
+    "choices": [
+      {
+        "label": "全社停課一小時，現場大掃除加寫檢討書",
+        "effect": { "budget": -5, "morale": -10, "trust": 15, "fame": 0 },
+        "feedback": "組長點頭放行沒扣分，但你買清潔用品花了點小錢，社員也累翻了。"
+      },
+      {
+        "label": "硬掰這是『裝置藝術與活動籌備中』",
+        "effect": { "budget": 0, "morale": 8, "trust": -18, "fame": 6 },
+        "feedback": "社員笑到快瘋掉，這段對話傳遍全校，但社團評鑑被記警告一次。"
+      }
+    ]
+  },
+  {
+    "id": "evt_gear_broken",
+    "title": "社產器材離奇陣亡",
+    "speaker": "器材長",
+    "minWeek": 3,
+    "text": "社團最貴的那台主力設備突然冒出一陣白煙，再也打不開了。距離下次校內表演只剩兩週！",
+    "choices": [
+      {
+        "label": "直接送原廠急件維修，咬牙吞下帳單",
+        "effect": { "budget": -22, "morale": 5, "trust": 8, "fame": 5 },
+        "feedback": "器材滿血復活，財產清冊也安全過關，只是社費存摺數字看了想哭。"
+      },
+      {
+        "label": "上網買二手零件，找社員熬夜土炮修理",
+        "effect": { "budget": -8, "morale": 12, "trust": -8, "fame": 4 },
+        "feedback": "雖然外殼用電火布纏了一圈有點危險，但修好那一刻全社歡呼！"
+      }
+    ]
+  },
+  {
+    "id": "evt_fair_stall",
+    "title": "校慶園遊會擺攤決策",
+    "speaker": "活動長",
+    "minWeek": 3,
+    "text": "園遊會快到了，這是整學期最有機會大賺社費的黃金檔期！你們要賣什麼？",
+    "choices": [
+      {
+        "label": "重本進貨『乾冰特效氣泡飲』拚高單價",
+        "effect": { "budget": 22, "morale": -5, "trust": -5, "fame": 15 },
+        "feedback": "冒煙飲料在 IG 狂洗版，營業額破紀錄，只是衛生股長盯了你們一整天。"
+      },
+      {
+        "label": "穩紮穩打賣冷泡茶加社團手作徽章",
+        "effect": { "budget": 12, "morale": 8, "trust": 10, "fame": 5 },
+        "feedback": "備料輕鬆又合乎食安規定，大家邊賣邊玩超開心。"
+      }
+    ]
+  },
+  {
+    "id": "evt_officer_fight",
+    "title": "幹部群組深夜大吵架",
+    "speaker": "副社長",
+    "minWeek": 4,
+    "text": "半夜一點，美宣長和公關長在 LINE 群組為成發主視覺吵起來，甚至有人喊出『那我退幹算了』！",
+    "choices": [
+      {
+        "label": "動用社費請所有幹部吃宵夜當面把話講開",
+        "effect": { "budget": -12, "morale": 18, "trust": 0, "fame": 0 },
+        "feedback": "一頓鹹酥雞配珍奶化解所有心結，團隊士氣反而比之前更強。"
+      },
+      {
+        "label": "強硬拍板採用折衷版設計，要求大家先顧進度",
+        "effect": { "budget": 0, "morale": -12, "trust": 6, "fame": 4 },
+        "feedback": "進度準時交付了，但群組裡接下來三天沒人敢講話。"
+      }
+    ]
+  },
+  {
+    "id": "evt_school_event",
+    "title": "學校臨時徵召支援典禮",
+    "speaker": "學務主任",
+    "minWeek": 4,
+    "text": "「同學，下週外賓來參訪，學校需要一個社團免費支援開場演出，順便幫你們記嘉獎喔！」",
+    "choices": [
+      {
+        "label": "霸氣接下！趁機在師長面前刷一波好感度",
+        "effect": { "budget": -6, "morale": -8, "trust": 20, "fame": 10 },
+        "feedback": "雖然週末要加練很累，但主任當場答應之後優先核准你們的場地申請。"
+      },
+      {
+        "label": "以『段考前夕社員課業為重』婉拒",
+        "effect": { "budget": 0, "morale": 12, "trust": -12, "fame": -4 },
+        "feedback": "社員感謝你沒把大家拿去當免費勞工，不過主任臉色不太好看。"
+      }
+    ]
+  },
+  {
+    "id": "evt_final_showcase",
+    "title": "期末成發場地升級抉擇",
+    "speaker": "成發總召",
+    "minWeek": 5,
+    "text": "校內演藝廳剛好有空檔可以升級專業燈光音響，但租金與押金會吃掉一大筆預算。",
+    "choices": [
+      {
+        "label": "梭哈升級燈光音響！要辦就辦成全校傳說",
+        "effect": { "budget": -20, "morale": 15, "trust": 5, "fame": 22 },
+        "feedback": "燈光暗下的瞬間全場尖叫，學弟妹隔天紛紛私訊問下學期怎麼入社！"
+      },
+      {
+        "label": "維持基本規格，把預算留給慶功宴與下屆交接",
+        "effect": { "budget": 10, "morale": 10, "trust": 10, "fame": 6 },
+        "feedback": "雖然舞台樸素了點，但收支穩健，學弟妹接手時對你感激涕零。"
+      }
+    ]
+  }
+]
