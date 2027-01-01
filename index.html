@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>高中社團經費生存戰</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- 錯誤提示區（若直接點開本機 HTML 觸發 CORS 時顯示） -->
+    <div id="error-box" class="panel hidden">
+      <h2>無法讀取劇本檔</h2>
+      <p id="error-msg"></p>
+    </div>
+
+    <!-- 畫面一：選擇社團開局 -->
+    <section id="screen-select" class="screen">
+      <header class="title-header">
+        <span class="badge">MVP v0.1</span>
+        <h1>高中社團經費生存戰</h1>
+        <p class="subtitle">任一數值歸零即倒社，撐過本學期成為傳奇社長！</p>
+      </header>
+      <div id="club-list" class="club-list"></div>
+      <footer class="meta-footer">
+        已解鎖結局：<span id="codex-count">0</span> 種
+      </footer>
+    </section>
+
+    <!-- 畫面二：遊戲主畫面 -->
+    <section id="screen-game" class="screen hidden">
+      <header class="hud-top">
+        <div class="club-info">
+          <strong id="hud-club-name">社團名稱</strong>
+          <span id="hud-passive" class="passive-tag">被動技能</span>
+        </div>
+        <div class="week-badge">第 <span id="hud-week">1</span> / <span id="hud-max-week">10</span> 週</div>
+      </header>
+
+      <!-- 四大核心數值 -->
+      <div class="stats-grid">
+        <div class="stat-item" data-stat="budget">
+          <div class="stat-label"><span>💰 社費</span><span id="val-budget">50</span></div>
+          <div class="stat-bar"><div id="bar-budget" class="stat-fill"></div></div>
+        </div>
+        <div class="stat-item" data-stat="morale">
+          <div class="stat-label"><span>🔥 凝聚</span><span id="val-morale">50</span></div>
+          <div class="stat-bar"><div id="bar-morale" class="stat-fill"></div></div>
+        </div>
+        <div class="stat-item" data-stat="trust">
+          <div class="stat-label"><span>🏫 信任</span><span id="val-trust">50</span></div>
+          <div class="stat-bar"><div id="bar-trust" class="stat-fill"></div></div>
+        </div>
+        <div class="stat-item" data-stat="fame">
+          <div class="stat-label"><span>📣 知名</span><span id="val-fame">50</span></div>
+          <div class="stat-bar"><div id="bar-fame" class="stat-fill"></div></div>
+        </div>
+      </div>
+
+      <!-- 事件卡牌 -->
+      <main class="card" id="event-card">
+        <div class="speaker-tag" id="event-speaker">人物</div>
+        <h2 id="event-title">事件標題</h2>
+        <p id="event-text" class="event-text">事件內容載入中...</p>
+
+        <!-- 選項區 -->
+        <div id="choices-box" class="choices-box"></div>
+
+        <!-- 結果回饋區 -->
+        <div id="feedback-box" class="feedback-box hidden">
+          <div id="delta-tags" class="delta-tags"></div>
+          <p id="feedback-text"></p>
+          <button id="btn-next" class="btn-primary">進入下一週 →</button>
+        </div>
+      </main>
+    </section>
+
+    <!-- 畫面三：結算與結局畫面 -->
+    <section id="screen-end" class="screen hidden">
+      <div class="card end-card">
+        <span id="end-type" class="badge">結局</span>
+        <h2 id="end-title">結局名稱</h2>
+        <p id="end-desc" class="event-text"></p>
+        <div id="end-summary" class="end-summary"></div>
+        <button id="btn-restart" class="btn-primary">重新挑戰新學期</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/engine.js"></script>
+</body>
+</html>
