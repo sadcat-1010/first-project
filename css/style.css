@@ -1,0 +1,306 @@
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-light: #334155;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --good: #4ade80;
+  --danger: #f87171;
+  --warn: #facc15;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+#app {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.title-header {
+  text-align: center;
+  padding: 16px 0 8px;
+}
+
+.title-header h1 {
+  font-size: 1.6rem;
+  margin: 8px 0;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(56, 189, 248, 0.15);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* 社團選擇清單 */
+.club-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.club-btn {
+  background: var(--surface);
+  border: 1px solid var(--surface-light);
+  border-radius: 14px;
+  padding: 14px 16px;
+  text-align: left;
+  color: var(--text);
+  cursor: pointer;
+  transition: transform 0.12s, border-color 0.15s;
+}
+
+.club-btn:hover, .club-btn:active {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.club-btn h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.club-btn p {
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.club-passive {
+  font-size: 0.8rem;
+  color: var(--warn);
+}
+
+.meta-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+/* 遊戲內 HUD */
+.hud-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--surface);
+  padding: 12px 14px;
+  border-radius: 12px;
+}
+
+.club-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.passive-tag {
+  font-size: 0.75rem;
+  color: var(--warn);
+}
+
+.week-badge {
+  background: var(--surface-light);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  background: var(--surface);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.stat-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  margin-bottom: 5px;
+}
+
+.stat-bar {
+  height: 8px;
+  background: var(--bg);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.stat-fill {
+  height: 100%;
+  width: 50%;
+  background: var(--accent);
+  border-radius: 999px;
+  transition: width 0.35s ease, background-color 0.25s ease;
+}
+
+.stat-item.danger .stat-fill {
+  background: var(--danger);
+}
+
+.stat-item.danger .stat-label {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+/* 事件卡片 */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--surface-light);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.speaker-tag {
+  align-self: flex-start;
+  background: var(--surface-light);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.event-text {
+  line-height: 1.65;
+  font-size: 0.98rem;
+  color: #e2e8f0;
+}
+
+.choices-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.choice-btn {
+  background: var(--bg);
+  border: 1px solid var(--surface-light);
+  color: var(--text);
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+  line-height: 1.4;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.choice-btn:hover, .choice-btn:active {
+  border-color: var(--accent);
+  background: #162238;
+}
+
+.feedback-box {
+  border-top: 1px solid var(--surface-light);
+  padding-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeIn 0.2s ease;
+}
+
+.delta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.delta-pill {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.delta-pill.up { color: var(--good); }
+.delta-pill.down { color: var(--danger); }
+
+.btn-primary {
+  width: 100%;
+  background: var(--accent);
+  color: #0f172a;
+  border: none;
+  border-radius: 12px;
+  padding: 13px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+.end-card {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.end-summary {
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.panel {
+  background: #451a1a;
+  border: 1px solid var(--danger);
+  border-radius: 12px;
+  padding: 16px;
+  line-height: 1.6;
+}
